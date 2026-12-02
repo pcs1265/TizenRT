@@ -10,7 +10,7 @@ Please find project details at [Wiki](https://github.com/Samsung/TizenRT/wiki) e
 
 - [Environment Setup](#environment-setup)
 - [How to Build](#how-to-build)
-- [Supported Board / Emulator](#supported-board--emulator)
+- [Supported Board / Emulator](#supported-bodard--emulator)
 
 ## Environment Setup
 
